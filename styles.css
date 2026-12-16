@@ -841,6 +841,14 @@ h4 {
   gap: 14px;
 }
 
+.team-group {
+  margin-top: 34px;
+}
+
+.team-group > .section-kicker {
+  margin-bottom: 14px;
+}
+
 .person-card {
   display: flex;
   align-items: center;
